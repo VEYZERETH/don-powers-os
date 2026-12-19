@@ -1,3 +1,4 @@
+import './browser.js';
 import './journal.js';
 import {registry,store,esc} from '../core.js';
 const P=(id,name,icon,order,about,pin)=>registry.register({id,name,icon,order,pin,status:'planned',about,widget:()=>`<p>Planned. ${esc(about)}</p>`,view:()=>`<h2>${esc(name)}</h2><div class="card"><h3>Planned<span class="badge">not built</span></h3><p>${esc(about)}</p></div>`});
@@ -11,4 +12,3 @@ registry.register({id:'powers',name:'Powers Assets',icon:'◈',order:20,pin:true
   try{const d=await (await fetch(u+'/api/registry',{cache:'no-store'})).json();(d.divisions||[]).forEach(x=>registry.fromDescriptor(x,u));m.textContent=`Found ${(d.divisions||[]).length} divisions.`}catch(e){m.textContent='Could not read the registry: '+e.message}}}}});
 P('ecom','E-commerce','🛒',30,'Stores, suppliers, pricing, orders, tracking and returns. Providers are added by configuration.');
 P('freelance','Freelance','✎',31,'Fiverr and other platforms: gigs, orders, client requests and tasks.');
-P('browser','Browser','◎',33,'Built-in browser with tabs, bookmarks and saved sites.');
