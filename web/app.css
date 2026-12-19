@@ -1,0 +1,23 @@
+:root{--bg:#0b1220;--card:#141b2b;--card2:#1b2438;--ink:#e8e2d0;--mute:#8d97aa;--line:#26314a;--gold:#c9a24b;--good:#4cc784;--bad:#ff7d6e;--warn:#e0b34a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}html,body{margin:0;height:100%}body{background:var(--bg);color:var(--ink);font:15px/1.45 "Segoe UI",Roboto,system-ui,sans-serif}
+#app{display:flex;flex-direction:column;height:100%}
+header{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--line)}
+header h1{font:600 18px Georgia,serif;margin:0;letter-spacing:.2px}header h1 b{color:var(--gold);font-weight:600}
+main{flex:1;overflow:auto;padding:14px 14px 90px}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#0e1626;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav a{flex:1;text-align:center;padding:10px 4px;color:var(--mute);text-decoration:none;font-size:12px}nav a.on{color:var(--gold)}nav a i{display:block;font-style:normal;font-size:19px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px}
+.card h3{margin:0 0 6px;font-size:15px;display:flex;justify-content:space-between;gap:8px;align-items:center}
+.card p,.mute{color:var(--mute);margin:4px 0}
+.badge{font-size:11px;padding:2px 8px;border-radius:99px;border:1px solid var(--line);color:var(--mute);white-space:nowrap}
+.badge.active,.badge.yes{color:var(--good);border-color:var(--good)}.badge.awaiting,.badge.partial{color:var(--warn);border-color:var(--warn)}.badge.failed{color:var(--bad);border-color:var(--bad)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.grid .card{margin:0}
+button,.btn{background:var(--gold);color:#1a1405;border:0;border-radius:8px;padding:9px 14px;font-weight:600;font-size:14px}
+button.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}
+.row small{color:var(--mute);display:block}.dot{width:8px;height:8px;border-radius:50%;background:var(--gold);display:inline-block;margin-right:6px}
+.bell{position:relative;background:none;color:var(--ink);padding:4px 8px;font-size:20px}.bell s{position:absolute;top:-2px;right:0;background:var(--bad);color:#fff;text-decoration:none;font-size:10px;border-radius:9px;padding:0 5px}
+.banner{background:var(--gold);color:#1a1405;padding:8px 14px;text-align:center;font-weight:600}
+h2{font:600 17px Georgia,serif;margin:6px 0 12px}h4{color:var(--gold);margin:16px 0 4px;font-size:13px}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--gold)}
